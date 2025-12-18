@@ -1,0 +1,212 @@
+[
+  {
+    "id": "dai",
+    "name": "傣族",
+    "name_en": "Dai",
+    "is_official_56": true,
+    "population_global": 1500000,
+    "population_china": 1320000,
+    "rank_in_china": 20,
+    "main_regions": ["Yunnan"],
+    "specific_areas": ["Xishuangbanna (西双版纳)", "Dehong (德宏)", "Jinghong (景洪)"],
+    "interview_date": "2024",
+    "interviewee": {
+      "name": "Local artisan & community members",
+      "location": "Xishuangbanna (西双版纳)",
+      "role": "craft practitioners / cultural narrators"
+    },
+    "cultural_items": [
+      {
+        "id": "dai_water_splashing_festival",
+        "category": "festival",
+        "name": "泼水节",
+        "name_en": "Water-Splashing Festival",
+        "description": "A major Dai festival celebrating renewal, blessing, and community joy through water-splashing rituals.",
+        "tags": ["festival", "blessing", "renewal"],
+        "ethnic_group": "傣族",
+        "ethnic_id": "dai"
+      },
+      {
+        "id": "dai_textile_weaving",
+        "category": "craft",
+        "name": "织锦与纺织",
+        "name_en": "Brocade Weaving & Textiles",
+        "description": "Traditional textile techniques including patterned weaving and clothing ornamentation.",
+        "tags": ["craft", "textile", "weaving"],
+        "ethnic_group": "傣族",
+        "ethnic_id": "dai"
+      },
+      {
+        "id": "dai_buddhist_temples",
+        "category": "history",
+        "name": "南传佛教与寺庙文化",
+        "name_en": "Theravada Buddhism & Temple Culture",
+        "description": "Religious life and temple-centered community practices common in Dai regions.",
+        "tags": ["religion", "temple", "community"],
+        "ethnic_group": "傣族",
+        "ethnic_id": "dai"
+      }
+    ]
+  },
+  {
+    "id": "miao",
+    "name": "苗族",
+    "name_en": "Miao",
+    "is_official_56": true,
+    "population_global": 11000000,
+    "population_china": 9400000,
+    "rank_in_china": 5,
+    "main_regions": ["Guizhou", "Hunan", "Yunnan", "Sichuan", "Guangxi"],
+    "specific_areas": ["Kaili (凯里)", "Leishan (雷山)", "Xijiang (西江千户苗寨)"],
+    "interview_date": "2024",
+    "interviewee": {
+      "name": "Local singer & embroidery artisan",
+      "location": "Guizhou (贵州)",
+      "role": "folk singer / craft practitioner"
+    },
+    "cultural_items": [
+      {
+        "id": "miao_silver_jewelry",
+        "category": "craft",
+        "name": "苗银工艺",
+        "name_en": "Miao Silverwork",
+        "description": "Distinctive silver jewelry and headpieces used in ceremonial clothing and festivals.",
+        "tags": ["craft", "silver", "ornament"],
+        "ethnic_group": "苗族",
+        "ethnic_id": "miao"
+      },
+      {
+        "id": "miao_embroidery",
+        "category": "craft",
+        "name": "苗绣",
+        "name_en": "Miao Embroidery",
+        "description": "Highly detailed embroidery patterns encoding local myths, identity, and aesthetics.",
+        "tags": ["craft", "embroidery", "pattern"],
+        "ethnic_group": "苗族",
+        "ethnic_id": "miao"
+      },
+      {
+        "id": "miao_folk_songs",
+        "category": "literature",
+        "name": "苗族古歌与民歌",
+        "name_en": "Miao Ancient Songs & Folk Songs",
+        "description": "Oral traditions passed through singing, often used to convey history and moral teachings.",
+        "tags": ["oral tradition", "songs", "history"],
+        "ethnic_group": "苗族",
+        "ethnic_id": "miao"
+      }
+    ]
+  },
+  {
+    "id": "mosuo",
+    "name": "摩梭",
+    "name_en": "Mosuo",
+    "is_official_56": false,
+    "disclaimer": "Note: Mosuo (摩梭) is included here as a cultural community. It is not one of China’s officially recognized 56 ethnic minorities and is often administratively classified under Naxi (纳西族).",
+    "population_global": 50000,
+    "population_china": 50000,
+    "rank_in_china": null,
+    "main_regions": ["Yunnan", "Sichuan"],
+    "specific_areas": [
+      "Lugu Lake (泸沽湖)",
+      "Yongning (永宁)",
+      "Ninglang (宁蒗)",
+      "Muli (木里)",
+      "Yanyuan (盐源)"
+    ],
+    "interview_date": "2023",
+    "interviewee": {
+      "name": "Khenpo (堪布) & Garen Ose (噶仁俄色)",
+      "location": "Lugu Lake region (泸沽湖地区)",
+      "role": "religious practitioners / cultural narrators"
+    },
+    "cultural_items": [
+      {
+        "id": "mosuo_karma",
+        "category": "mythology",
+        "name": "因果报应",
+        "name_en": "Karma (因果报应)",
+        "description": "Stories and moral reasoning about consequences across lifetimes, emphasizing respect toward sacred objects (e.g., Buddha images, Thangka murals 唐卡) and the ethical risks of turning religion into manipulation.",
+        "story": {
+          "protagonists": "Khenpo (堪布), local community narratives",
+          "plot": "Examples describe harm following disrespect toward sacred objects (e.g., damaging a Bodhisattva statue 菩萨, using Thangka murals 唐卡 as an apron). Karma is explained as a moral system: one-third shaped by past lives, one-third by family lineage, and one-third by present effort. Religion is framed as teaching goodness and should not be commercialized through fear-based scams (e.g., pay to avoid accidents).",
+          "moral": "Do good, avoid exploitation, and respect spiritual and cultural artifacts; different religions can coexist without hostility."
+        },
+        "tags": ["Karma (因果报应)", "ethics", "religion", "oral narratives"],
+        "ethnic_group": "摩梭",
+        "ethnic_id": "mosuo"
+      },
+      {
+        "id": "mosuo_five_taboos",
+        "category": "ritual",
+        "name": "五大禁忌",
+        "name_en": "Five Taboos (五大禁忌)",
+        "description": "A moral code used as self-discipline for believers: no killing, no stealing, no lying, no harmful intent, and no alcohol.",
+        "taboos": [
+          { "name": "No Killing (杀生)", "notes": "Includes harm to animals and nature; framed as compassion and ecological responsibility." },
+          { "name": "No Stealing (偷盗)", "notes": "Includes robbery and deceitful gains; unethical profiteering is considered karmically harmful." },
+          { "name": "No Lying (谎言)", "notes": "Keep promises; avoid insults and deception." },
+          { "name": "No Harmful Intent (邪意)", "notes": "Do not destroy others’ families or relationships." },
+          { "name": "No Alcohol (饮酒)", "notes": "Alcohol is said to reduce clarity and wisdom." }
+        ],
+        "tags": ["taboos", "ethics", "self-discipline", "belief system"],
+        "ethnic_group": "摩梭",
+        "ethnic_id": "mosuo"
+      },
+      {
+        "id": "mosuo_thangka_and_murals",
+        "category": "history",
+        "name": "唐卡文化与寺庙壁画",
+        "name_en": "Thangka (唐卡), Temple Murals, and Scripture Repositories",
+        "description": "Religious art and visual systems describing protectors, buddhas, cosmology, and lineage; includes explanations of murals (e.g., Four Heavenly Kings 四大天王) and the Six Realms (六道轮回).",
+        "key_terms_bilingual": [
+          "Yungdrung Bon (雍仲苯教)",
+          "Kangyur (《甘珠尔》)",
+          "Tonpa Shenrab Miwoche (辛饶米沃佛)",
+          "Sakya school (萨迦派)",
+          "Six Realms of Rebirth (六道轮回)",
+          "Four Heavenly Kings (四大天王)"
+        ],
+        "summary_points": [
+          "Religious traditions are described as compatible in moral purpose (teaching goodness).",
+          "Bon texts and temple art are presented as containing history, astronomy, architecture, and ethics.",
+          "Murals communicate cosmology: three fortunate realms and three unfortunate realms within the Six Realms (六道轮回).",
+          "A critique is included against fear-based monetization of religion."
+        ],
+        "tags": ["Thangka (唐卡)", "murals", "Bon (雍仲苯教)", "cosmology"],
+        "ethnic_group": "摩梭",
+        "ethnic_id": "mosuo"
+      },
+      {
+        "id": "mosuo_buddhism_origin_syncretism",
+        "category": "history",
+        "name": "佛教起源与融合观",
+        "name_en": "Buddhism: Origins, Learning System, and Syncretic View",
+        "description": "Religion is described as a step-by-step learning system (like schooling) that includes arts, music, and ethics, and is not positioned as contradictory to science.",
+        "summary_points": [
+          "Buddhism is framed as a philosophical system guiding compassion and social harmony.",
+          "Differences among religions are treated as different paths toward similar ethical goals.",
+          "The narrative stresses openness: across cultures, sciences, and belief systems."
+        ],
+        "tags": ["Buddhism", "syncretism", "ethics", "philosophy"],
+        "ethnic_group": "摩梭",
+        "ethnic_id": "mosuo"
+      },
+      {
+        "id": "mosuo_daba_opening_the_road",
+        "category": "ritual",
+        "name": "达巴开路仪式",
+        "name_en": "Daba (达巴) “Opening-the-Road” Funeral Rite",
+        "description": "A core Mosuo religious practice where only Daba (达巴) can perform the route-recitation that guides a deceased person’s soul back to ancestral homelands.",
+        "ritual_structure": {
+          "role_distinction": "Daba (达巴) recites detailed ancestral route place-names; Lamas (喇嘛) focus on chanting for liberation/transition and rebirth.",
+          "why_it_matters": "Different clans/surnames require different routes; Daba must memorize routes for local lineages.",
+          "compatibility_view": "Two destinations/interpretations are not considered contradictory; both can coexist in community belief."
+        },
+        "tags": ["Daba (达巴)", "funeral rite", "oral recitation", "ancestral route"],
+        "ethnic_group": "摩梭",
+        "ethnic_id": "mosuo"
+      }
+    ]
+  }
+]

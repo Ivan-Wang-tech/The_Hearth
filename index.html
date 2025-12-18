@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chinese Ethnic Minorities Digital Archive</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+</head>
+
+<body class="page-index">
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-sticky">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html" style="font-size: 1.3rem;">
+        <i class="bi bi-book"></i> The Hearth
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#ethnic-list">Communities</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <h1 class="hero-title"><i class="bi bi-book"></i> Chinese Ethnic Minorities Digital Archive</h1>
+      <div class="hero-stats" id="heroStats">
+        <div class="hero-stat-item">
+          <span class="hero-stat-number" id="heroEthnicCount">-</span>
+          <span class="hero-stat-label">Communities</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat-item">
+          <span class="hero-stat-number" id="heroCulturalCount">-</span>
+          <span class="hero-stat-label">Cultural Items</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Search -->
+  <div class="container">
+    <div class="search-container">
+      <div class="search-box">
+        <i class="bi bi-search"></i>
+        <input type="text" id="searchInput" placeholder="Search Communities, festivals, myths..." />
+        <button onclick="performSearch()"><i class="bi bi-search"></i> Search</button>
+      </div>
+      <div id="searchResults"></div>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <section id="statistics">
+      <div class="row" id="statsCards">
+        <div class="col-md-3 col-sm-6">
+          <div class="stat-card">
+            <div class="stat-number" id="statEthnicGroups">-</div>
+            <div class="text-muted">Communities</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="stat-card">
+            <div class="stat-number" id="statPopulation">-</div>
+            <div class="text-muted">Total Population</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="stat-card">
+            <div class="stat-number" id="statCulturalItems">-</div>
+            <div class="text-muted">Cultural Items</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="stat-card">
+            <div class="stat-number" id="statCategories">-</div>
+            <div class="text-muted">Cultural Categories</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visualization">
+      <h2 class="section-title"><i class="bi bi-bar-chart"></i> Data Visualization</h2>
+      <div class="row">
+        <div class="col-md-6">
+          <div class="card">
+            <div class="card-header">Population Comparison</div>
+            <div class="card-body">
+              <div id="populationChart" class="chart-container"></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card">
+            <div class="card-header">Cultural Items Comparison</div>
+            <div class="card-body">
+              <div id="itemsChart" class="chart-container"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ethnic-list">
+      <h2 class="section-title"><i class="bi bi-people"></i> Communities</h2>
+      <div class="row" id="ethnicList">
+        <div class="col-12 text-center">
+          <div class="spinner-border text-primary" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <h2 class="section-title"><i class="bi bi-table"></i> Cross-Group Comparison</h2>
+    <div class="card">
+      <div class="card-body">
+        <div class="table-responsive">
+          <table class="table table-hover">
+            <thead>
+              <tr>
+                <th>Ethnic Group</th>
+                <th>Population (10k)</th>
+                <th>National Rank</th>
+                <th>Cultural Items</th>
+                <th>Main Regions</th>
+              </tr>
+            </thead>
+            <tbody id="comparisonBody">
+              <tr><td colspan="5" class="text-center">Loading...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="card mt-5 bg-light">
+      <div class="card-body text-center">
+        <h5><i class="bi bi-info-circle"></i> About This Platform</h5>
+        <p class="mb-1">This is a <strong>multi-ethnic cultural digital archive platform</strong>.</p>
+        <p class="mb-1">It supports multi-group data management, cross-group comparisons, and detailed cultural item views.</p>
+        <p class="text-muted"><small>Version: V3.0 | Tech Stack: Static + Bootstrap 5 + ECharts</small></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal fade" id="itemDetailModal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="itemDetailTitle">Loading...</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body" id="itemDetailBody">
+          <div class="text-center">
+            <div class="spinner-border text-primary" role="status"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer-simple mt-5">
+    <div class="container text-center py-4">
+      <div class="footer-links mb-3">
+        <a href="index.html">Home</a>
+        <span class="mx-2">|</span>
+        <a href="about.html">About</a>
+        <span class="mx-2">|</span>
+        <a href="#ethnic-list">Communities</a>
+      </div>
+      <p class="text-muted small mb-0">Chinese Ethnic Minorities Digital Archive | Version 3.0 | 2024-2025</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
